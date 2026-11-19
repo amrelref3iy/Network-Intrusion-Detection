@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Dataset
+dataset/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
