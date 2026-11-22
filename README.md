@@ -233,7 +233,7 @@ API Documentation: Coming Soon
 
 Electronics and Computer Engineering Student
 
-GitHub: [Amr ELrefaiy](https://github.com/YOUR_USERNAME)
+GitHub: [Amr ELrefaiy](https://github.com/amrelref3iy)
 
 ---
 
