@@ -48,7 +48,6 @@ The system is trained using the CIC-IDS2017 dataset and provides a web interface
 
 ## 📊 Dataset
 
-This project uses the **CIC-IDS2017 Dataset**.
 
 The dataset contains network traffic records representing benign activities and different types of cyberattacks.
 
@@ -111,7 +110,6 @@ Network-Intrusion-Detection/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Network-Intrusion-Detection.git
 ```
 
 ```bash
